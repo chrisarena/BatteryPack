@@ -1,0 +1,30 @@
+[
+  {
+    "map_id": "7HgV84f5",
+    "label": "Sniper Paintball ++",
+    "chk_sha256": "562a845c83d51785c528eb82aa5ec8a34c1cf10160d758afdb2332dadf8d7cb0",
+    "expected_classic_hypers": "present",
+    "expectation_source": "User: Snipers ++ has hypers; Snipers v310 does not. Variant identities resolved from local metadata."
+  },
+  {
+    "map_id": "42xqrYp7",
+    "label": "Sniper Bald + Extras v310",
+    "chk_sha256": "1462bf310cad5dd2caa45f37f98a4ac80560276091ce2864137990315b126df9",
+    "expected_classic_hypers": "absent",
+    "expectation_source": "User: Snipers ++ has hypers; Snipers v310 does not. Variant identities resolved from local metadata."
+  },
+  {
+    "map_id": "BzDt8kcG",
+    "label": "Sniper Bald + Extras v310",
+    "chk_sha256": "36887754b246e47f20f2c7eec5bb725035c37efa2c2e57d1fa99dcca12e7cd73",
+    "expected_classic_hypers": "absent",
+    "expectation_source": "User: Snipers ++ has hypers; Snipers v310 does not. Variant identities resolved from local metadata."
+  },
+  {
+    "map_id": "6gV4ztg5",
+    "label": "Sniper Bald + Extras V310",
+    "chk_sha256": "470af6108cd2235b5c0d7a1abd4fa8dc29649e81f617f659009fe563913861b0",
+    "expected_classic_hypers": "absent",
+    "expectation_source": "User: Snipers ++ has hypers; Snipers v310 does not. Variant identities resolved from local metadata."
+  }
+]

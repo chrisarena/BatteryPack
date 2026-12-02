@@ -1,0 +1,4 @@
+interface:
+  display_name: "StarCraft Map Analyzer"
+  short_description: "Inspect map slots, forces, hypers and mission text"
+  default_prompt: "Use $starcraft-map-analyzer to inspect this map's player slots, forces, hyper triggers, briefing, and objectives."
