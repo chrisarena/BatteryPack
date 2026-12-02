@@ -10,10 +10,4 @@ run-logs/
 *.chk
 *.zip
 
-# Basketball Street downloads and analysis results
-/lineages/basketball-street/data/
-/lineages/basketball-street/reports/
-/lineages/basketball-street/comparison.txt
-/lineages/basketball-street/decoded.json
-/lineages/basketball-street/gameplay-diffs.txt
-/lineages/basketball-street/v3-v8-raw-trigger-diff.json
+/skills/battery-pack-release/

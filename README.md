@@ -3,6 +3,8 @@ Battery Pack
 
 This map pack is a curated collection of classic UMS games- the best ever created for StarCraft: Brood War.
 
+The 60 maps selected so far can be viewed here: [battery_pack.md](battery_pack.md)
+
 # Map Selection Goals
 
 - Games should be top examples of their genre that remained popular for at least several years
@@ -10,7 +12,7 @@ This map pack is a curated collection of classic UMS games- the best ever create
 - This pack targets games prominent between release to 2009: few selected maps were first seen later
 - Versions selected should represent the mainline path; what returning players would expect to see
 - Maps should allow as many players as possible, after accounting for a game's constraints
-- Any maps that had notable bugs, evidence of rigging, or clear imbalances were discarded
+- Any maps that had notable bugs, evidence of rigging, secrets, or clear imbalances were discarded
 - Any maps that lacked sufficiently widespread proliferation were ignored
 - The first seen map meeting all criteria with no apparent issues was selected for the pack
 
@@ -21,6 +23,7 @@ I manually compiled a list of several dozen games from memory, then sought out e
 - First, I wrote `evaluate_maps.py` to query scmscx.com, identify maps matching given strings, and rank them
 - Output from this tool is logged in `fetch_logs.md` as a resource to others
 - Next, I built `phylogeny.py` to compare various versions of a map and build the likely tree
+- The phylogeny images generated can be viewed here: https://imgur.com/a/N8hmo6K
 
 The first tool allows simply querying `Evolves` to display a list of the most widespread versions of the game ever created. Some deduplication code is necessary to handle timezone issues, after which the majority of maps fall short of 5 or 10 unique uploads and were filtered out. For games with sufficiently complex histories, creating a phylogeny is necessary in order to identify each map's ancestry and trace the most popular branches through the years. This usually allowed a single crux version to be identified which had the most longterm influence.
 
@@ -34,10 +37,10 @@ The first tool allows simply querying `Evolves` to display a list of the most wi
 
 # Acknowledgements
 
-**ayylmao** for creating https://scmscx.com which makes this possible, and to all of the contributors who've uploaded their archives.
+**ayylmao** for creating https://scmscx.com which made this possible, and to contributors who shared their archives
 
-**tec27**, **2Pacalypse-**, and others for more than a decade of effort dilligently crafting the future of Brood War: https://shieldbattery.net
+**tec27**, **2Pacalypse-**, and others for more than a decade of effort dilligently crafting the future of Brood War
 
-**ESR**, for writing *[The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/index.html#catbmain)* while we were just kids making maps. It explains how all of this is supposed to work.
+**ESR**, for writing *[The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/index.html#catbmain)* which explains how all of this is supposed to work
 
-**Jeff Strain**, for building StarEdit, fighting for its public release, and thus accelerating user generated content by decades.
+**Jeff Strain**, for building StarEdit, fighting for its public release, and accelerating user content by decades

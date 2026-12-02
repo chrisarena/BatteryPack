@@ -1,14 +1,15 @@
-PROTECT THE QUEEN — FYRE SCENARIO COMPARISON
+# PROTECT THE QUEEN — FYRE SCENARIO COMPARISON
 
-x5V2bT9s https://scmscx.com/map/x5V2bT9s fd1d2850aad32381ecfb30f71216536ad7d02ee96703d1b0ede62ee074ea2050
-B7rkh58R https://scmscx.com/map/B7rkh58R 3cd9ac73a096da8f86405e4240c1cf2b0ef08d53d401993d346f12c04a6ed339
-sxhpkk4d https://scmscx.com/map/sxhpkk4d ea58d2616053c9791dc662bf27701ee11d390c0cda02aec3cf015438ca666d9d
-k5jjGT4G https://scmscx.com/map/k5jjGT4G 19186a86b07e4631d530fbcce209b26bac00146fc87fb29d00aa2d8b23f89677
+- [x5V2bT9s](https://scmscx.com/map/x5V2bT9s) `fd1d2850aad32381ecfb30f71216536ad7d02ee96703d1b0ede62ee074ea2050`
+- [B7rkh58R](https://scmscx.com/map/B7rkh58R) `3cd9ac73a096da8f86405e4240c1cf2b0ef08d53d401993d346f12c04a6ed339`
+- [sxhpkk4d](https://scmscx.com/map/sxhpkk4d) `ea58d2616053c9791dc662bf27701ee11d390c0cda02aec3cf015438ca666d9d`
+- [k5jjGT4G](https://scmscx.com/map/k5jjGT4G) `19186a86b07e4631d530fbcce209b26bac00146fc87fb29d00aa2d8b23f89677`
 
 Each pair below compares the supplied files in version-label order. The two Fyre 5 files have the same title. Their order here does not establish chronology. Times sum scripted waits from the start of the wave to its last enemy spawn.
 
+## x5V2bT9s -> B7rkh58R
 
-x5V2bT9s -> B7rkh58R
+```text
 Changed scenario sections: STR, TECx, TRIG, UNIT, UNIx
 
 Wave | first file -> second file (enemy composition and last spawn)
@@ -109,8 +110,11 @@ P6 Sniper Lord (ID 100) | 4 -> 10
 P6 Deceitful Traitor (ID 103) | 5 -> 10
 P6 The Queen (ID 104) | 0 -> 3
 P7 unit 203 (ID 203) | 0 -> 2
+```
 
-B7rkh58R -> sxhpkk4d
+## B7rkh58R -> sxhpkk4d
+
+```text
 Changed scenario sections: ISOM, MRGN, MTXM, PTEx, SIDE, STR, TECx, TILE, TRIG, UNIT, UNIx, UPRP, UPUS
 
 Wave | first file -> second file (enemy composition and last spawn)
@@ -311,8 +315,11 @@ P6 The Queen (ID 104) | 3 -> 0
 P7 Select A Unit (ID 63) | 1 -> 0
 P7 unit 101 (ID 101) | 122 -> 121
 P7 unit 203 (ID 203) | 2 -> 0
+```
 
-sxhpkk4d -> k5jjGT4G
+## sxhpkk4d -> k5jjGT4G
+
+```text
 Changed scenario sections: PUNI, PUPx, STR, TECx, TRIG, UNIT, UNIx, UPGx
 
 Wave | first file -> second file (enemy composition and last spawn)
@@ -444,3 +451,4 @@ P8 unit 131 (ID 131) | 0 -> 1
 P12 unit 176 (ID 176) | 0 -> 10
 P12 unit 177 (ID 177) | 0 -> 13
 P12 unit 188 (ID 188) | 0 -> 6
+```

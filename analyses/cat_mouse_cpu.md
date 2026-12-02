@@ -1,4 +1,5 @@
-CAT & MOUSE CPU — CONTEXT AUDIT AND CORRECTED CONCLUSIONS
+# CAT & MOUSE CPU — CONTEXT AUDIT AND CORRECTED CONCLUSIONS
+
 27 Nov 2026
 
 The previous claim that ten versions form one established code lineage was
@@ -8,7 +9,8 @@ map inheritor. The revised network diagram should be read as candidate
 similarities, not an established genealogy. This audit supersedes its broad
 cross-family claim.
 
-STRONGLY SUPPORTED FAMILIES
+## STRONGLY SUPPORTED FAMILIES
+
 1. Wetrix CPU series: internal v1 / v1.2, v2, v3. Early variant ordering is
    unresolved. Recovered raw matches already preserve numeric location IDs,
    in addition to trigger logic. v2/v3 share 70 raw stored triggers, including
@@ -26,7 +28,8 @@ STRONGLY SUPPORTED FAMILIES
    identical effective build/training permissions. They differ elsewhere,
    including placements and location geometry, so are not identical files.
 
-WEAKER CROSS-FAMILY SIMILARITIES
+## WEAKER CROSS-FAMILY SIMILARITIES
+
 Wetrix / Cat Secret / CPU-Stack / Jungle share closely similar shop logic.
 Winter / Cat Secret share a flag/jail trigger with one changed Wait value.
 DIRT / Cat Secret share two short cat-targeting routines after ignoring owner
@@ -35,12 +38,14 @@ not sufficient here to join the maps into one established inheritor lineage.
 SCV configuration, broader unit settings and building permissions differ
 materially across those branches.
 
-SCV CONFIGURATION
+## SCV CONFIGURATION
+
 All rows below use custom unit settings, before upgrades or runtime changes.
 Damage is the configured base damage for Fusion Cutter (weapon 13).
 Time is stored training time in game frames; it is not a shop-trigger delay.
 Cost is stored unit training cost, not the trigger-shop price.
 
+```text
 Map family        HP  Armor Damage Time(frames) Mineral Gas  SCV training allowed
 Wetrix (all 4)    10    0     25      300          50    0   No
 Winter / DIRT      1    0     50      300          50    0   No
@@ -49,6 +54,7 @@ CPU / Stack      10    0     50       15          25    0   Yes
 Jungle           10    0     10      225          30    0   No
 Garage           10    0     25      300          50    0   Yes
 XL Better        50   10      5      300           0   10   No
+```
 
 All SCVs have zero configured shields. All have zero per-upgrade Fusion
 Cutter damage bonus except Garage, which stores +1.
@@ -56,7 +62,8 @@ Names differ: Wetrix "SCV (25)"; Winter/DIRT "Tech Mouse ($25$)";
 Cat Secret "SCV -=25=-"; CPU/Stack "Robotic Mouse -=25=-";
 Jungle "Lego Toy (30)"; Garage "RObOt-WOrKer ($25)"; XL "Robotic Mouse".
 
-ORDINARY TERRAN BUILDING PERMISSIONS
+## ORDINARY TERRAN BUILDING PERMISSIONS
+
 These are effective PUNI permissions for every configured human in each
 sample, resolving per-player/default flags. All configured human slots agree
 within each map. These are permission lists, not runtime verification of
@@ -74,7 +81,8 @@ Garage: Command Center, Supply Depot, Barracks, Bunker.
 XL Better: none of the ordinary SCV-constructed Terran building types enabled.
 Refinery is disabled for all human players in all 12 sampled maps.
 
-LOCATION CONTEXT
+## LOCATION CONTEXT
+
 The earlier pass canonicalized locations separately in each trigger. That
 was insufficient to establish preserved relationships across a trigger block.
 This audit retains the actual IDs for selected shop sequences and verifies
@@ -107,7 +115,8 @@ Cat Secret vs DIRT targeting routines:
 
 Selected mappings and full geometry are in context-evidence.json.
 
-BROADER CUSTOM SETTINGS CHECK
+## BROADER CUSTOM SETTINGS CHECK
+
 Comparing configured numeric HP/shield/armor/time/mineral/gas columns for
 units customized in both maps, omitting names and weapon tables:
   Winter / Cat Secret: 0 of 28 identical.
@@ -120,9 +129,10 @@ stat edits do not disprove ancestry, and common/default-like values do not
 prove it. In contrast, Winter/DIRT and the two Cat Secret variants preserve
 much broader settings in addition to substantial trigger evidence.
 
-REPRODUCE
+## REPRODUCE
+
 .venv/bin/python output/cat-mouse-cpu-lineage/context.py
-Inputs: data/*.chk; source hashes were verified against SCMSCX metadata.
+Inputs: `data/*.chk`; source hashes were verified against SCMSCX metadata.
 Output: context-evidence.json and context-summary.txt.
 Original full source IDs, links and dates are in lineage-notes.txt.
 Binary settings references:
